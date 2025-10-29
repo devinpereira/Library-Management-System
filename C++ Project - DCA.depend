@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1705039180 source:c:\users\devin pereira\onedrive\desktop\c++ project - dca\main.cpp
+	<iostream>
+	<fstream>
+	<conio.h>
+	<iomanip>
+	<ctime>
+
